@@ -142,5 +142,5 @@ with formlabs.PreFormApi.start_preform_server(pathToPreformServer=pathToPreformS
     print(f"Importing {file_path}")
     oriented_file_path = orient_largest_face_to_build_plate(file_path)
     new_model = preform.api.import_model(scene.id, {"file": oriented_file_path, "repair_behavior": RepairBehaviorModel.IGNORE})
-    form_file_name = "orient_test.form"
+    form_file_name = "models/bad_orientations/orient_test.form"
     preform.api.save_form_file("default", LoadFormFileRequest(file=form_file_name))
